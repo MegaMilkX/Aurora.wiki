@@ -5,7 +5,7 @@ On object destruction the window will be destroyed. Hence this class is non-copy
 
 To handle windows events you should call a static Au::Window::PollMessages(). Otherwise your window will stay frozen.
 
-Example:
+### Example:
 ```CPP
 #include <aurora/window.h>
 
