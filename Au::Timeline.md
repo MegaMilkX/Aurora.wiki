@@ -20,22 +20,21 @@ timeline.Evaluate(36); // Calculates a value for time of 36
 
 ### Interface:
 ```CPP
+// Defines a keyframe with specified value at a timeslot
 void Timeline::SetKey(unsigned int time, T value)
 ```
 
-Defines a keyframe with specified value at a timeslot
 ```CPP
+// Removes a keyframe
 void Timeline::ClearKey(unsigned int time)
 ```
 
-Removes a keyframe
 ```CPP
+// Returns a keyframe at specified timeslot. Creates one if none present.
 Keyframe<T>& Timeline::operator[](unsigned int time)
 ```
 
-Returns a keyframe at specified timeslot. Creates one if none present.
 ```CPP
+// Calculates a value for specified time
 T Timeline::Evaluate(unsigned int time)
 ```
-
-Calculates a value for specified time
