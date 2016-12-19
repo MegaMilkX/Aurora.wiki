@@ -4,6 +4,8 @@ Timeline class is used to build curves that represent value changing over time. 
 ### Example usage:
 
 ```CPP
+#include <aurora/timeline.h>
+
 struct MyFloatInterpolator
 {
     float operator()(const Keyframe<float>& first, const Keyframe<float>& second, unsigned int time)
@@ -12,10 +14,13 @@ struct MyFloatInterpolator
     }
 };
 
-Au::Timeline<float, MyFloatInterpolator> timeline;
-timeline[0] = 0.0f; // Sets a keyframe at 0
-timeline[100] = 56.0f;
-timeline.Evaluate(36); // Calculates a value for time of 36
+int main()
+{
+    Au::Timeline<float, MyFloatInterpolator> timeline;
+    timeline[0] = 0.0f; // Sets a keyframe at 0
+    timeline[100] = 56.0f;
+    timeline.Evaluate(36); // Calculates a value for time of 36
+}
 ```
 
 ### Interface:
