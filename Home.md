@@ -1,3 +1,3 @@
 # Welcome to the Aurora wiki!
 
-[Au::Timeline](#)
+[Au::Timeline](https://github.com/MegaMilkX/Aurora/wiki/Au::Timeline)
